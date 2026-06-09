@@ -24,6 +24,7 @@ KARAVAN RADIO FM|http://i.klikhost.com/8190/stream.aac
 RADIO RAPMA FM UMS|http://c2.siar.us:9999/stream
 JIZ FM|http://pu.klikhost.com/proxy/jizfm/stream
 GERONIMO|http://ig.idstreamer.com:8090//live
+GCD FM 98.6|http://studio1.indostreamers.com:8014/stream/1/;
 
 #kategori:Islami
 Radio Rodja Bogor|http://radioislamindonesia.com/rodja.mp3
