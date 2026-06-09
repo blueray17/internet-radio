@@ -22,6 +22,8 @@ RADIO JPI FM|http://i.klikhost.com:9618/stream.aac
 RADIO GENTARA WONOGIRI|http://s1.gntr.net/radio/8080/gentara128
 KARAVAN RADIO FM|http://i.klikhost.com/8190/stream.aac
 RADIO RAPMA FM UMS|http://c2.siar.us:9999/stream
+JIZ FM|http://pu.klikhost.com/proxy/jizfm/stream
+GERONIMO|http://ig.idstreamer.com:8090//live
 
 #kategori:Islami
 Radio Rodja Bogor|http://radioislamindonesia.com/rodja.mp3
