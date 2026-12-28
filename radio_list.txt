@@ -3,6 +3,7 @@ Mettaswara Indo 2000an|http://mettaswara.com:8700/indo00
 Mettaswara Indonesia|http://mettaswara.com:8700/indo
 Mettaswara Jawa|http://mettaswara.com:8700/java
 Paramuda Bandung|http://i.klikhost.com/8332/;
+Mettaswara Slowrock|https://mettaswara.com:8700//slowrock
 TOPFM 95.1|http://streaming.topfm951.net:9510/stream
 IRadio Jakarta|http://n12.radiojar.com/4ywdgup3bnzuv
 
